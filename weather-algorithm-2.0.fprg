@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="weather-algorithm-2.0"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-13 11:46:40 "/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLVEwQTVGNk87MjAyNi0xMi0xMzsiMTA6NDg6NTYgIjsyNjQ0"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLVEwQTVGNk87MjAyNi0xMi0xMzsiMTE6NDY6NDAgIjsxOzI3NDQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="days" type="Integer" array="False" size=""/>
+            <declare name="temp" type="Integer" array="False" size=""/>
+            <declare name="total" type="Integer" array="False" size=""/>
+            <declare name="avg" type="Real" array="False" size=""/>
+            <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1076;&#1085;&#1080;&quot;" newline="True"/>
+            <input variable="days"/>
+            <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1090;&#1077;&#1084;&#1087;&#1077;&#1088;&#1072;&#1090;&#1091;&#1088;&#1091;&quot;" newline="True"/>
+            <input variable="temp"/>
+            <assign variable="total" expression="days + temp"/>
+            <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1090;&#1077;&#1084;&#1087;&#1077;&#1088;&#1072;&#1090;&#1091;&#1088;&#1091;&quot;" newline="True"/>
+            <input variable="temp"/>
+            <assign variable="total" expression="total + temp"/>
+            <output expression="&quot;&#1045;&#1097;&#1105; &#1086;&#1076;&#1080;&#1085;&#1072; &#1090;&#1077;&#1084;&#1087;&#1077;&#1088;&#1072;&#1090;&#1091;&#1088;&#1072;&quot;" newline="True"/>
+            <input variable="temp"/>
+            <assign variable="total" expression="total + temp"/>
+            <output expression="&quot;&#1045;&#1097;&#1105; &#1086;&#1076;&#1080;&#1085;&#1072; &#1090;&#1077;&#1084;&#1087;&#1077;&#1088;&#1072;&#1090;&#1091;&#1088;&#1072;&quot;" newline="True"/>
+            <input variable="temp"/>
+            <assign variable="total" expression="total + temp"/>
+            <assign variable="avg" expression="total / days"/>
+            <output expression="&quot;&#1057;&#1088;&#1077;&#1076;&#1085;&#1072;&#1103; &quot; &amp; avg" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
